@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    可选：如果你装了 .NET SDK，用这个工程构建也行（dotnet build -c Release）。
+    代码本身是 C# 5 语法，系统自带的 csc.exe 也能直接编译，见 build.cmd。
+
+    注意 System.Diagnostics.PerformanceCounter 在 .NET 8 上是独立 NuGet 包，
+    首次构建需要联网还原；用 build.cmd 走 .NET Framework 则完全离线。
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>5</LangVersion>
+    <AssemblyName>TaskbarMeter</AssemblyName>
+    <RootNamespace>TaskbarMeter</RootNamespace>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>

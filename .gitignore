@@ -1,0 +1,15 @@
+# build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# local test/debug artifacts
+tools/*.exe
+tools/*.log
+.backup-*.zip
+docs-src-*.png
+shot*.png
+crop*.png
